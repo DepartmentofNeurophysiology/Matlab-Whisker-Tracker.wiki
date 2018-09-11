@@ -23,18 +23,18 @@ A trace is any of the following:
 
 * Tip missing - Each pixel of a trace is on a whisker, but a small part (more than ~20 pxl (see remarks) but less than ~30%) of the whisker is missing
 
-<figure><img src="../Images/im8.png" width="400"></figure>
+<figure><img src="./Images/im8.png" width="400"></figure>
 
 * Noisy ending - All pixels of the whisker are traced, but some annotations on either endpoint of the trace is marking non-whisker pixels
 
-<figure><img src="../Images/im9.png" width="400"></figure>
+<figure><img src="./Images/im9.png" width="400"></figure>
 
 
 * False - The trace does not contain (enough) information about a whisker. This is the case if the trace is not on a whisker at all, if too many faulty pixels are traced, or too few pixels are traced:
 
 <figure><img src="./Images/im12.png" width="400"></figure>
-<figure><img src="../Images/im11.png" width="400"></figure>
-<figure><img src="../Images/im10.png" width="400"></figure>
+<figure><img src="./Images/im11.png" width="400"></figure>
+<figure><img src="./Images/im10.png" width="400"></figure>
 
 
 # Remarks
@@ -42,14 +42,14 @@ There are special cases on the above conditions:
 * The tracker is programmed to stop tracking about ~10 pixels from large shapes (mouse/setup). These shapes are often not in focus, as such their border is blurry and tracking is not reliable. Thus a trace can miss part of its base or tip, but the trace is still correct: 
 
 
-<figure><img src="../Images/im2.png" width="400"></figure>
+<figure><img src="./Images/im2.png" width="400"></figure>
 
 * When part of the whisker is covered, for instance by the platform or headstage, but the visible part of the trace is fully tracked, it counts as correct:
 
 
-<figure><img src="../Images/im5.png" width="400"></figure>
+<figure><img src="./Images/im5.png" width="400"></figure>
 
 * Whiskers are blurred at the tip, either due to motion or being out of the focal range. When it becomes uncertain what pixels are the backbone of the trace, the tracker should not continue tracking. Thus small blurred tips are notated as 'correct' (typically up to 20pixels are allowed):
 
-<figure><img src="../Images/im6.png" width="400"></figure>
+<figure><img src="./Images/im6.png" width="400"></figure>
 
