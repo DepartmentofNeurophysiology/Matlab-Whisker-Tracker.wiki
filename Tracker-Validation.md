@@ -18,7 +18,7 @@ After evaluating a frame, the results are automatically saved in a '#_Evaluation
 # Definitions
 A trace is any of the following:
 * Correct - Each pixel of a trace is on the whisker, no parts of the whisker are missing (exceptions below)
-<figure><img src="../Images/im7.png" width="400"></figure>
+<figure><img src="./Images/im7.png" width="400"></figure>
 
 
 * Tip missing - Each pixel of a trace is on a whisker, but a small part (more than ~20 pxl (see remarks) but less than ~30%) of the whisker is missing
