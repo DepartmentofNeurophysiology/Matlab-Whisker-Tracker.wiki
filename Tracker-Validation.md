@@ -7,4 +7,6 @@ The goal of MWT validation is to see to what extend the tracker produces expecte
 # Remarks
 There are special cases on the above conditions:
 * The tracker is programmed to stop tracking about ~10 pixels from large shapes (mouse/setup). These shapes are often not in focus, as such their border is blurry and tracking is not reliable. Thus a trace can miss part of its base, but the trace is still correct: 
-[[Images/im2.png]] | [[Images/im3.png]]
+| im1                |  im2               |
+:-------------------:|:-------------------:
+| [[Images/im2.png]] | [[Images/im3.png]] |
