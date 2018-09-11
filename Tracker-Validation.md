@@ -32,7 +32,7 @@ A trace is any of the following:
 
 * False - The trace does not contain (enough) information about a whisker. This is the case if the trace is not on a whisker at all, if too many faulty pixels are traced, or too few pixels are traced:
 
-<figure><img src="../Images/im12.png" width="400"></figure>
+<figure><img src="./Images/im12.png" width="400"></figure>
 <figure><img src="../Images/im11.png" width="400"></figure>
 <figure><img src="../Images/im10.png" width="400"></figure>
 
