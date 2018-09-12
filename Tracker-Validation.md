@@ -23,19 +23,19 @@ A trace is any of the following:
 
 * Tip missing - Each pixel of a trace is on a whisker, but a small part (more than ~20 pxl (see remarks) but less than ~30%) of the whisker is missing
 
-<figure><img src="./Images/im8.png" width="400"></figure>
+<p align="center"><img src="./Images/im8.png" width="400"></p>
 
 * Noisy ending - All pixels of the whisker are traced, but some annotations on either endpoint of the trace is marking non-whisker pixels
 
-<figure><img src="./Images/im9.png" width="400"></figure>
+<p align="center"><img src="./Images/im9.png" width="400"></p>
 
 
 * False - The trace does not contain (enough) information about a whisker. This is the case if the trace is not on a whisker at all, if too many faulty pixels are traced, or too few pixels are traced:
-
+<p align="center">
 <figure><img src="./Images/im12.png" width="400"></figure>
 <figure><img src="./Images/im11.png" width="400"></figure>
 <figure><img src="./Images/im10.png" width="400"></figure>
-
+</p>
 
 # Remarks
 There are special cases on the above conditions:
