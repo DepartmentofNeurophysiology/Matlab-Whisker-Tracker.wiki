@@ -64,11 +64,10 @@ There are special cases on the above conditions:
 The function `printEval` will display the results from evaluations as saved in the '#_Evaluation.mat' files. Usage:
 
 To display information for individual evaluation files saved in a path '~/Videopath':
-<p align="center">
-`printEval('disp','ALL','path','~/Videopath')`
-</p>
+<center>`printEval('disp','ALL','path','~/Videopath')`<\center>
+
 To display only the average over all videos:
-<p align="center">
-`printEval('disp','TOTAL','path','~/Videopath')`
-</p>
+
+<center>`printEval('disp','TOTAL','path','~/Videopath')`<\center>
+
 
