@@ -1,7 +1,12 @@
 # Goal
 The goal of MWT validation is to see to what extend the tracker produces expected results. 
 
-# Evaluate data
+* [Data Evaluation](#data-evaluation)
+* [Evaluation definitions](#evaluation-definitions)
+* [Remarks](#remarks)
+* [Display results](#display-results)
+
+# Data Evaluation
 To evaluate tracker performance follow the steps below:
 <p align="center">
 [[Images/verGUI.png]]
@@ -16,7 +21,7 @@ for each displayed trace the question, is the trace correct? should be answered:
 ````
 After evaluating a frame, the results are automatically saved in a '#_Evaluation.mat' file. When quitting during a sessions, the button 'quit' can be used. On startup of evaluation on the same video, a dialog will ask whether to continue with the previous session or not (answer with capital Y for yes).
 
-# Definitions
+# Evaluation definitions
 A trace is any of the following:
 * Correct - Each pixel of a trace is on the whisker, no parts of the whisker are missing (exceptions below)
 <p align="center"><img src="./Images/im7.png" width="400"></p>
@@ -53,4 +58,17 @@ There are special cases on the above conditions:
 * Whiskers are blurred at the tip, either due to motion or being out of the focal range. When it becomes uncertain what pixels are the backbone of the trace, the tracker should not continue tracking. Thus small blurred tips are notated as 'correct' (typically up to 20pixels are allowed):
 
 <p align="center"><img src="./Images/im6.png" width="400"></p>
+
+
+# Display results
+The function `printEval` will display the results from evaluations as saved in the '#_Evaluation.mat' files. Usage:
+
+To display information for individual evaluation files saved in a path '~/Videopath':
+
+`printEval('disp','ALL','path','~/Videopath')`
+
+To display only the average over all videos:
+
+`printEval('disp','TOTAL','path','~/Videopath')`
+
 
