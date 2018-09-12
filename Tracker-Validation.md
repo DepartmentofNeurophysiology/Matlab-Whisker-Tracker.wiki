@@ -3,8 +3,9 @@ The goal of MWT validation is to see to what extend the tracker produces expecte
 
 # Evaluate data
 To evaluate tracker performance follow the steps below:
-
+<p align="center">
 [[Images/verGUI.png]]
+</p>
 ````
 run `verify_data`
 select a '#_compiled.mat' file 
