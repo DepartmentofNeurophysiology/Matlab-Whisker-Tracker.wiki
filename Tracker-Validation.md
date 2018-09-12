@@ -42,14 +42,14 @@ There are special cases on the above conditions:
 * The tracker is programmed to stop tracking about ~10 pixels from large shapes (mouse/setup). These shapes are often not in focus, as such their border is blurry and tracking is not reliable. Thus a trace can miss part of its base or tip, but the trace is still correct: 
 
 
-<figure><img src="./Images/im2.png" width="400"></figure>
+<p align="center"><img src="./Images/im2.png" width="400"></p>
 
 * When part of the whisker is covered, for instance by the platform or headstage, but the visible part of the trace is fully tracked, it counts as correct:
 
 
-<figure><img src="./Images/im5.png" width="400"></figure>
+<p align="center"><img src="./Images/im5.png" width="400"></p>
 
 * Whiskers are blurred at the tip, either due to motion or being out of the focal range. When it becomes uncertain what pixels are the backbone of the trace, the tracker should not continue tracking. Thus small blurred tips are notated as 'correct' (typically up to 20pixels are allowed):
 
-<figure><img src="./Images/im6.png" width="400"></figure>
+<p align="center"><img src="./Images/im6.png" width="400"></p>
 
